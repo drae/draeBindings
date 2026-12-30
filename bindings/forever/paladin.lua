@@ -58,11 +58,12 @@ local palaBase = {
 
 	shift = {
 		-- Mouse based
-		BUTTON3 = "m|/stopcasting\n/cancelqueuedspell\n/cast [@FOCUS,exists,harm,known:Repentance][known:Repentance] Repentance",
+		BUTTON3 =
+		"m|/stopcasting\n/cancelqueuedspell\n/cast [@FOCUS,exists,harm,known:Repentance][known:Repentance] Repentance",
 		BUTTON4 = "s|Holy Wrath", -- Undead/Demon AoE
 		BUTTON5 = "s|Judgement",
 		[6] = "m|/stopcasting\n/cancelqueuedspell\n/cast Divine Shield",
-		[8] = "",
+		[8] = "s|Seal of the Crusader",
 		[9] = "",
 
 		-- Keyboard based
@@ -79,7 +80,7 @@ local palaBase = {
 		BUTTON3 = "m|/stopcasting\n/cancelqueuedspell\n/cast [@FOCUS,exists,harm][] Turn Undead",
 		BUTTON5 = "s|Consecration",
 		[6] = "m|/cast [@MOUSEOVER,help][@PLAYER] Lay on Hands",
-		[8] = "s|Seal of the Crusader",
+		[8] = "",
 	},
 
 	ctrl = {
@@ -112,7 +113,7 @@ local prot = {
 ]]
 local ret = {
 	-- Mouse based
-	[8] = "m|/cast [known:Seal of Command] Seal of Command; Seal of Righteousness",
+	[8] = "m|/cast [known:Seal of Command] Seal of Command",
 }
 
 --[[
@@ -123,7 +124,7 @@ local holy = {
 	-- Mouse based
 	BUTTON4 = "m|/cast [@TARGET,harm,known:Holy Shock] Holy Shock; Exorcism",
 	[7] = "m|/cast [@MOUSEOVER,exists,known:Light's Vigil][known:Light's Vigil] Light's Vigil",
-	[8] = "m|/cast [known:Seal of Wisdom] Seal of Wisdom; Seal of Righteousness",
+	[8] = "m|/cast [known:Seal of Wisdom] Seal of Wisdom",
 
 	-- Keyboard based
 	["`"] = "m|/use 13\n/cast [known:Divine Favor] Divine Favor",
@@ -135,7 +136,8 @@ local holy = {
 
 	alt = {
 		-- Keyboard based
-		F = "m|/use Major Mana Potion\n/use Superior Mana Potion\n/use Greater Mana Potion\n/use Mana Potion\n/use Lesser Mana Potion\n/use Minor Mana Potion",
+		F =
+		"m|/use Major Mana Potion\n/use Superior Mana Potion\n/use Greater Mana Potion\n/use Mana Potion\n/use Lesser Mana Potion\n/use Minor Mana Potion",
 	},
 }
 
